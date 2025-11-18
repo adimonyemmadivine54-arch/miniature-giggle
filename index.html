@@ -1,0 +1,61 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ope don't have sense</title>
+  <style>
+    /* Full-page red background and centered blue text */
+    :root{
+      --bg: #ff2b2b; /* vivid red */
+      --text: #0b63ff; /* bright blue */
+    }
+    html,body{
+      height:100%;
+      margin:0;
+      padding:0;
+      background:var(--bg);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      color:var(--text);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }.container{
+  text-align:center;
+  padding:2rem;
+}
+
+h1{
+  font-size:clamp(2.5rem, 8vw, 6rem);
+  line-height:0.9;
+  margin:0;
+  letter-spacing: -0.02em;
+  text-transform:none;
+  font-weight:800;
+  text-shadow: 0 4px 24px rgba(0,0,0,0.25);
+}
+
+/* Small subtitle if the user wants to add context */
+p.sub{
+  margin-top:1rem;
+  font-size:1rem;
+  opacity:0.95;
+}
+
+/* Make it look good on very small screens */
+@media (max-width:420px){
+  h1{font-size:clamp(2rem,10vw,3.5rem);} 
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>ope don't have sense</h1>
+    <p class="sub">(edit this line in the HTML if you want a different subtitle)</p>
+  </div>
+</body>
+</html>
